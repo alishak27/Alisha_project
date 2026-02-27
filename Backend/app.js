@@ -7,6 +7,7 @@ const cors = require("cors");
 const bookroute = require("./routes/route"); 
 const authRoutes = require('./routes/authRoute');
 const { protect } = require('./middleware/authMiddleware');
+const User = require('./dbmodels/User');
 
 // Log to verify middleware is loaded correctly
 console.log("Middleware Check - protect is a:", typeof protect);
